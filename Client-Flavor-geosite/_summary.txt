@@ -1,0 +1,8 @@
+=== СВОДКА: Client-Flavor-geosite ===
+Всего категорий: 3
+Всего элементов: 331888
+
+Детализация по категориям:
+- GEOGAGA-MAIN: 203 элементов (domain: 203)
+- GEOGAGA-BLOCK: 223564 элементов (keyword: 4, domain: 223179, full: 381)
+- GEOGAGA-DIRECT: 108121 элементов (regex: 3, domain: 108112, full: 6)
